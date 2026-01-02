@@ -7,7 +7,7 @@
 ##   [AADL Working Group](The-Iron-Giant-Theorem/wiki)
 
 ### 🗺️ Working Papers
-*   [Coherence-Engine-‐Next-Steps]("Coherence-Engine"-‐Next-Steps)
+*   [AADL Working Group Working Paper v0.1 (Draft-for-Comment)](AADL--Working-Group:-Working-Paper-v0.1-(Draft-for-Comment))
 
 ### 💻 Next Steps
 
